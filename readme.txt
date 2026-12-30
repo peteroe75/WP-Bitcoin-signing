@@ -1,4 +1,4 @@
-Human written explination: https://proe.whimm.ing/about/how-to-send-yourself-a-certified-letter-with-bitcoin/
+Human written explanation: https://proe.whimm.ing/about/how-to-send-yourself-a-certified-letter-with-bitcoin/
 
 === WP Signing ===
 Stable tag: 0.2.0
